@@ -1,0 +1,21 @@
+# Environment files: .env.example is the committed template
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Audio and logs
+*.wav
+*.mp3
+*.ulaw
+*.log
+
+# macOS
+.DS_Store
+transcripts/

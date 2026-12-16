@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+deepgram-sdk>=7.23,<8
+python-dotenv
+requests
